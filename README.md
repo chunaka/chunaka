@@ -1,6 +1,6 @@
 # Hola, soy Juan Camilo Castro 👋
 
-Estudiante de **9.º semestre de Ingeniería de Sistemas y Computación** en la Universidad
+Estudiante de **Ingeniería de Sistemas y Computación** en la Universidad
 Tecnológica de Pereira (Colombia) y Técnico en Programación de Software (SENA).
 Busco mi **práctica profesional para 2027-1** en infraestructura, redes, DevOps o datos.
 
