@@ -40,7 +40,3 @@ Busco mi **práctica profesional para 2027-1** en infraestructura, redes, DevOps
 [LinkedIn](https://www.linkedin.com/in/juan-camilo-castro-montoya-145539340/)
 
 ---
-
-*Systems and Computer Engineering student (Colombia) looking for a 2027 internship in
-infrastructure, networking, DevOps or data. Linux user, Bash and Python automation,
-IPv4/IPv6 networking and Docker.*
